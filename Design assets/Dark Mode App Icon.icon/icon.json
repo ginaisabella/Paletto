@@ -48,7 +48,7 @@
         },
         {
           "fill" : "automatic",
-          "glass" : true,
+          "glass" : false,
           "image-name" : "Rectangle 3.svg",
           "name" : "Rectangle 3"
         }
